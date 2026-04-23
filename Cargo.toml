@@ -167,7 +167,7 @@ openssl = "0.10.61"
 proc-macro2 = "1.0.70"
 procfs = { version = "0.16.0", default-features = false }
 quote = "1.0.33"
-rand = { version = "0.8.5" }
+rand = { version = "0.8.6" }
 regex = "1.10.2"
 reqwest = { version = "0.12.9", default-features = false, features = [
     "blocking",
